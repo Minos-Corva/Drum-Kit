@@ -5,5 +5,7 @@ for(var i=0;i<buttons.length;i++){
 }
 
 function onClick(){
-    alert("I was Clicked");
+    var audio = new Audio('sounds/tom-1.mp3');
+    audio.play();
+    this.classList.toggle("clicked");
 }
