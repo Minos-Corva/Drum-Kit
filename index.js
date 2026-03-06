@@ -42,6 +42,7 @@ function onClick(){
         default:
             console.log(key);
     }
+    animation(key);
 }
 
 function onPress(event){
@@ -78,4 +79,14 @@ function onPress(event){
         default:
             console.log(key);
     }
+    animation(key);
+}
+
+function animation(key){
+    var element= document.getElementsByClassName(key)[0];
+    element.classList.toggle("pressed");
+    
+    setTimeout(function (){
+        element.classList.toggle("pressed");
+    }, 100);
 }
